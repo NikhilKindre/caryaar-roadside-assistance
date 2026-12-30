@@ -1,0 +1,38 @@
+I made this for a person who is stressed out. 
+They are standing next to a car that will not start. 
+They hold a phone in one hand. 
+The page needs to answer three things is help on the way, when will it get here and who do I call?
+
+The three hardest choices
+
+What to show when the signal drops. 
+A blank error page would leave the customer with nothing all. 
+So I keep the info on the screen. I add a note that it might be out of date. 
+I grey out the arrival time if there is one.. 
+I give them a "Try again" button.
+
+How to show a truck that's late. 
+Swapping 12 minutes for 25 without a word could feel like a lie. 
+So I show a "Running note, the new time and the first time.
+
+How motion to use. Movement can show what changed.. 
+It can also pull your eye away. I mostly animate when something changes. 
+I keep it short.. I turn it off for people who like less motion. 
+The loading spinners are the one exception.
+
+Left out on purpose
+
+A map. The status and the arrival time answer the question. 
+A map would just make the page load slower.
+
+With two days
+
+I would test on a real cheap Android phone and on slow internet. 
+I would ask a speaker to check the wording.. I would use real times instead of fixed demo values.
+
+AI use
+
+I used Stitch for the first screen design and Claude to write and fix the code. 
+I took out Tailwind because the brief does not allow UI kits. 
+I changed the colours and the font.. 
+I asked for changes to the animations and the job progress steps.
