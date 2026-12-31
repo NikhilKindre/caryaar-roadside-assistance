@@ -36,3 +36,26 @@ I used Stitch for the first screen design and Claude to write and fix the code.
 I took out Tailwind because the brief does not allow UI kits. 
 I changed the colours and the font.. 
 I asked for changes to the animations and the job progress steps.
+
+
+
+
+Goal: Someone who is worried should be able to see away if help is on the way, when it will get there and who to call.
+
+Layout: Status, arrival time and the main button go at the top. Below that come the driver details, job progress and cost. The test buttons sit at the bottom.
+
+Hard calls
+
+No internet: I keep the details on screen. I mark them as maybe out of date. I give a "Try option.
+
+Truck running late: I show both the time and the first estimate. That feels more honest to me.
+
+Animations: I mostly use them to show what has changed. They should not pull your attention away.
+
+Design: Light colours, dark text, big buttons, DM Sans and both English and Hindi.
+
+I wanted the page to stay light and simple.
+
+With two days: I would test on a cheap Android phone, on slow internet and with Hindi speakers.
+
+AI use: Stitch for the design and Claude for the code. Changed the colours and font and changed the animations and progress steps.
