@@ -2,21 +2,27 @@
 
 A mobile-friendly roadside assistance tracking page designed to help customers stay informed after booking roadside help.
 
+## Live Demo
+
+**[View CarYaar Roadside Assistance](https://caryaar-help.vercel.app)**
+
+Hosted on **Vercel**.
+
 ## Project Overview
 
 This project is a single-page UI for customers who have requested roadside assistance. It provides clear information about the assigned service partner, estimated arrival time, job progress, and payment status.
 
-The interface is designed with a mobile-first approach, keeping usability, readability, and accessibility in mind.
+The interface follows a mobile-first approach, focusing on usability, readability, and accessibility.
 
 ## Features
 
-- **Job Status Tracking:** Displays the progress of roadside assistance.
-- **ETA Display:** Shows the estimated arrival time.
+- **Job Status Tracking:** Displays roadside assistance progress.
+- **ETA Display:** Shows estimated arrival time.
 - **Driver Information:** Displays the assigned driver's name, vehicle type, and vehicle number.
-- **Payment Information:** Shows the total cost and payment status.
-- **Interactive Job States:** Allows reviewers to switch between different job progress states.
+- **Payment Information:** Shows total cost and payment status.
+- **Interactive Job States:** Allows reviewers to switch between job progress states.
 - **Multiple Languages:** Supports English and Hindi.
-- **Exceptional States:** Handles situations such as searching for a partner, a delayed vehicle, and lost internet connectivity.
+- **Exceptional States:** Handles partner searching, vehicle delays, and lost internet connectivity.
 - **Responsive Design:** Optimized for mobile screens and desktop browsers.
 
 ## Technologies Used
@@ -40,15 +46,6 @@ CarYaar-Assignment/
 └── updates and changes.txt
 ```
 
-| File | Description |
-|---|---|
-| `index.html` | Main webpage structure |
-| `style.css` | Styling, responsive layout, and animations |
-| `script.js` | Interactive functionality and job state management |
-| `README.md` | Project documentation |
-| `.gitignore` | Specifies files ignored by Git |
-| `updates and changes.txt` | Development notes and updates |
-
 ## How to Run Locally
 
 1. Clone the repository:
@@ -58,18 +55,17 @@ CarYaar-Assignment/
    ```
 
 2. Open the project folder.
+3. Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
 
-3. Open `index.html` directly in your browser.
+## Deployment
 
-   Alternatively, use the **Live Server** extension in Visual Studio Code.
+The website is deployed using [Vercel](https://vercel.com/).
 
-## Live Demo
-
-[View Live Project](ADD_YOUR_GITHUB_PAGES_LINK_HERE)
+**Live Website:** https://caryaar-help.vercel.app
 
 ## Project Purpose
 
-The goal of this assignment is to create a simple, intuitive, and reliable roadside assistance tracking experience that helps customers understand what is happening after they request help.
+The goal is to create a simple, intuitive, and reliable roadside assistance tracking experience that helps customers understand what is happening after requesting help.
 
 The interface focuses on clear status communication, quick access to important information, and usability on smaller mobile screens.
 
@@ -77,6 +73,5 @@ The interface focuses on clear status communication, quick access to important i
 
 **Nikhil Kindre**
 
-GitHub: [NikhilKindre](https://github.com/NikhilKindre)
-
-Repository: [CarYaar Roadside Assistance](https://github.com/NikhilKindre/caryaar-roadside-assistance)
+- GitHub: [NikhilKindre](https://github.com/NikhilKindre)
+- Repository: [CarYaar Roadside Assistance](https://github.com/NikhilKindre/caryaar-roadside-assistance)
