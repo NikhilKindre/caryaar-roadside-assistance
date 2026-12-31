@@ -1,58 +1,27 @@
-I made this for a person who is stressed out. 
+Goal: Someone who is worried should be able to see away if help is on the way.
+
+I made this for a person who is stressed out.
 They are standing next to a car that will not start. 
 They hold a phone in one hand. 
 The page needs to answer three things is help on the way, when will it get here and who do I call?
 
 The three hardest choices
 
-What to show when the signal drops. 
-A blank error page would leave the customer with nothing all. 
-So I keep the info on the screen. I add a note that it might be out of date. 
-I grey out the arrival time if there is one.. 
-I give them a "Try again" button.
+1.No internet:
+    A blank error page would leave the customer with nothing all. 
+    So I keep the info on the screen. I add a note that it might be out of date. 
+    I grey out the arrival time if there is one.. 
+    I give them a "Try again" button.
 
-How to show a truck that's late. 
-Swapping 12 minutes for 25 without a word could feel like a lie. 
-So I show a "Running note, the new time and the first time.
+2.Truck running late: 
 
-How motion to use. Movement can show what changed.. 
-It can also pull your eye away. I mostly animate when something changes. 
-I keep it short.. I turn it off for people who like less motion. 
-The loading spinners are the one exception.
+    How to show a truck that's late. 
+    Swapping 12 minutes for 25 without a word could feel like a lie. 
+    So I show a "Running note, the new time and the first time.
+    Animations: I mostly use them to show what has changed. They should not pull your attention away.
 
-Left out on purpose
-
-A map. The status and the arrival time answer the question. 
-A map would just make the page load slower.
-
-With two days
-
-I would test on a real cheap Android phone and on slow internet. 
-I would ask a speaker to check the wording.. I would use real times instead of fixed demo values.
-
-AI use
-
-I used Stitch for the first screen design and Claude to write and fix the code. 
-I took out Tailwind because the brief does not allow UI kits. 
-I changed the colours and the font.. 
-I asked for changes to the animations and the job progress steps.
-
-
-
-
-Goal: Someone who is worried should be able to see away if help is on the way, when it will get there and who to call.
-
-Layout: Status, arrival time and the main button go at the top. Below that come the driver details, job progress and cost. The test buttons sit at the bottom.
-
-Hard calls
-
-No internet: I keep the details on screen. I mark them as maybe out of date. I give a "Try option.
-
-Truck running late: I show both the time and the first estimate. That feels more honest to me.
-
-Animations: I mostly use them to show what has changed. They should not pull your attention away.
-
-Design: Light colours, dark text, big buttons, DM Sans and both English and Hindi.
+3.Design: 
+    Light colours, dark text, big buttons, DM Sans and both English and Hindi.
 
 I wanted the page to stay light and simple.
 
